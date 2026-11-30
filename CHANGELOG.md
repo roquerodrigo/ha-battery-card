@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.4.0](https://github.com/roquerodrigo/ha-battery-card/compare/v1.3.1...v1.4.0) (2026-11-30)
+
+### New features
+
+- The card and its editor are now available in German, including regional variants such as de-DE. ([#42](https://github.com/roquerodrigo/ha-battery-card/pull/42))
+
+### Bug fixes
+
+- Regional Slovak locales such as sk-SK now use the Slovak translation instead of falling back to English. ([#42](https://github.com/roquerodrigo/ha-battery-card/pull/42))
+
 ## [1.3.1](https://github.com/roquerodrigo/ha-battery-card/compare/v1.3.0...v1.3.1) (2026-11-25)
 
 ### Bug fixes
